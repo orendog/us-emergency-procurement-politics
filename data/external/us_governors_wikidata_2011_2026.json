@@ -1,0 +1,1185 @@
+[
+  {
+    "state": "Alaska",
+    "gov": "Jonathan Kreiss-Tomkins",
+    "party": "Alaska Democratic Party",
+    "start": "2026-12-07",
+    "end": null
+  },
+  {
+    "state": "Mississippi",
+    "gov": "Phil Bryant",
+    "party": "Republican Party",
+    "start": "2012-01-10",
+    "end": "2020-01-14"
+  },
+  {
+    "state": "Arizona",
+    "gov": "Doug Ducey",
+    "party": "Republican Party",
+    "start": "2015-01-05",
+    "end": "2023-01-02"
+  },
+  {
+    "state": "Oregon",
+    "gov": "Tina Kotek",
+    "party": "Democratic Party of Oregon",
+    "start": "2023-01-09",
+    "end": null
+  },
+  {
+    "state": "Louisiana",
+    "gov": "Jeff Landry",
+    "party": "Republican Party",
+    "start": "2024-01-08",
+    "end": null
+  },
+  {
+    "state": "New Jersey",
+    "gov": "Chris Christie",
+    "party": "Republican Party",
+    "start": "2010-01-19",
+    "end": "2018-01-16"
+  },
+  {
+    "state": "Maryland",
+    "gov": "Larry Hogan",
+    "party": "Republican Party",
+    "start": "2015-01-21",
+    "end": "2023-01-18"
+  },
+  {
+    "state": "South Dakota",
+    "gov": "Larry Rhoden",
+    "party": "Republican Party",
+    "start": "2025-01-25",
+    "end": null
+  },
+  {
+    "state": "Georgia",
+    "gov": "Sonny Perdue",
+    "party": "Republican Party",
+    "start": "2003-01-13",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "Hawaii",
+    "gov": "David Ige",
+    "party": "Democratic Party",
+    "start": "2014-12-01",
+    "end": "2022-12-05"
+  },
+  {
+    "state": "Hawaii",
+    "gov": "Josh Green",
+    "party": "Democratic Party",
+    "start": "2022-12-05",
+    "end": null
+  },
+  {
+    "state": "New Hampshire",
+    "gov": "John Lynch",
+    "party": "Democratic Party",
+    "start": "2005-01-06",
+    "end": "2013-01-03"
+  },
+  {
+    "state": "Nebraska",
+    "gov": "Jim Pillen",
+    "party": "Republican Party",
+    "start": "2023-01-05",
+    "end": null
+  },
+  {
+    "state": "Illinois",
+    "gov": "Bruce Rauner",
+    "party": "Republican Party",
+    "start": "2015-01-12",
+    "end": "2019-01-14"
+  },
+  {
+    "state": "Kansas",
+    "gov": "Mark Parkinson",
+    "party": "Democratic Party",
+    "start": "2009-04-28",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "Wyoming",
+    "gov": "Mark Gordon",
+    "party": "Republican Party",
+    "start": "2019-01-07",
+    "end": "2027-01-04"
+  },
+  {
+    "state": "Vermont",
+    "gov": "Jim Douglas",
+    "party": "Republican Party",
+    "start": "2003-01-09",
+    "end": "2011-01-06"
+  },
+  {
+    "state": "North Carolina",
+    "gov": "Roy Cooper",
+    "party": "Democratic Party",
+    "start": "2017-01-01",
+    "end": "2025-01-01"
+  },
+  {
+    "state": "Alaska",
+    "gov": "Bill Walker",
+    "party": "independent politician",
+    "start": "2014-12-01",
+    "end": "2018-12-03"
+  },
+  {
+    "state": "Idaho",
+    "gov": "Butch Otter",
+    "party": "Republican Party",
+    "start": "2007-01-01",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "Connecticut",
+    "gov": "Dannel Malloy",
+    "party": "Democratic Party",
+    "start": "2011-01-05",
+    "end": "2019-01-09"
+  },
+  {
+    "state": "Arizona",
+    "gov": "Jan Brewer",
+    "party": "Republican Party",
+    "start": "2009-01-21",
+    "end": "2015-01-05"
+  },
+  {
+    "state": "Oklahoma",
+    "gov": "Mary Fallin",
+    "party": "Republican Party",
+    "start": "2011-01-10",
+    "end": "2019-01-14"
+  },
+  {
+    "state": "New Jersey",
+    "gov": "Mikie Sherrill",
+    "party": "Democratic Party",
+    "start": "2026-01-20",
+    "end": null
+  },
+  {
+    "state": "Florida",
+    "gov": "Ron DeSantis",
+    "party": "Republican Party",
+    "start": "2019-01-08",
+    "end": "2027-01-05"
+  },
+  {
+    "state": "South Dakota",
+    "gov": "Dennis Daugaard",
+    "party": "Republican Party",
+    "start": "2011-01-08",
+    "end": "2019-01-05"
+  },
+  {
+    "state": "South Dakota",
+    "gov": "Kristi Noem",
+    "party": "Republican Party",
+    "start": "2019-01-05",
+    "end": "2025-01-25"
+  },
+  {
+    "state": "New Hampshire",
+    "gov": "Chris Sununu",
+    "party": "Republican Party",
+    "start": "2017-01-05",
+    "end": "2025-01-09"
+  },
+  {
+    "state": "South Carolina",
+    "gov": "Henry McMaster",
+    "party": "Republican Party",
+    "start": "2017-01-24",
+    "end": "2027-01-13"
+  },
+  {
+    "state": "Missouri",
+    "gov": "Eric Greitens",
+    "party": "Democratic Party",
+    "start": "2017-01-09",
+    "end": "2018-06-01"
+  },
+  {
+    "state": "North Carolina",
+    "gov": "Pat McCrory",
+    "party": "Republican Party",
+    "start": "2013-01-05",
+    "end": "2017-01-01"
+  },
+  {
+    "state": "Minnesota",
+    "gov": "Mark Dayton",
+    "party": "Democratic Party",
+    "start": "2011-01-03",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "Montana",
+    "gov": "Greg Gianforte",
+    "party": "Republican Party",
+    "start": "2021-01-04",
+    "end": null
+  },
+  {
+    "state": "New Hampshire",
+    "gov": "Kelly Ayotte",
+    "party": "Republican Party",
+    "start": "2025-01-09",
+    "end": null
+  },
+  {
+    "state": "Oregon",
+    "gov": "John Kitzhaber",
+    "party": "Democratic Party",
+    "start": "2011-01-10",
+    "end": "2015-02-18"
+  },
+  {
+    "state": "Washington",
+    "gov": "Bob Ferguson",
+    "party": "Democratic Party",
+    "start": "2025-01-15",
+    "end": null
+  },
+  {
+    "state": "California",
+    "gov": "Gavin Newsom",
+    "party": "Democratic Party",
+    "start": "2019-01-07",
+    "end": "2027-01-04"
+  },
+  {
+    "state": "Virginia",
+    "gov": "Terry McAuliffe",
+    "party": "Democratic Party",
+    "start": "2014-01-11",
+    "end": "2018-01-13"
+  },
+  {
+    "state": "Arkansas",
+    "gov": "Mike Beebe",
+    "party": "Democratic Party",
+    "start": "2007-01-09",
+    "end": "2015-01-13"
+  },
+  {
+    "state": "Utah",
+    "gov": "Gary Herbert",
+    "party": "Republican Party",
+    "start": "2009-08-11",
+    "end": "2021-01-04"
+  },
+  {
+    "state": "Michigan",
+    "gov": "Jennifer Granholm",
+    "party": "Democratic Party",
+    "start": "2003-01-01",
+    "end": "2011-01-01"
+  },
+  {
+    "state": "Missouri",
+    "gov": "Mike Kehoe",
+    "party": "Republican Party",
+    "start": "2025-01-13",
+    "end": null
+  },
+  {
+    "state": "Wisconsin",
+    "gov": "Tony Evers",
+    "party": "Democratic Party",
+    "start": "2019-01-07",
+    "end": "2027-01-04"
+  },
+  {
+    "state": "Wisconsin",
+    "gov": "Jim Doyle",
+    "party": "Democratic Party",
+    "start": "2003-01-07",
+    "end": "2011-01-03"
+  },
+  {
+    "state": "Wisconsin",
+    "gov": "Scott Walker",
+    "party": "Republican Party",
+    "start": "2011-01-03",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "Rhode Island",
+    "gov": "Daniel McKee",
+    "party": "Democratic Party",
+    "start": "2021-03-02",
+    "end": "2027-01-05"
+  },
+  {
+    "state": "Colorado",
+    "gov": "John Hickenlooper",
+    "party": "Democratic Party",
+    "start": "2011-01-11",
+    "end": "2019-01-08"
+  },
+  {
+    "state": "Vermont",
+    "gov": "Peter Shumlin",
+    "party": "Democratic Party",
+    "start": "2011-01-06",
+    "end": "2017-01-05"
+  },
+  {
+    "state": "California",
+    "gov": "Arnold Schwarzenegger",
+    "party": "Republican Party",
+    "start": "2003-11-17",
+    "end": "2011-01-03"
+  },
+  {
+    "state": "Michigan",
+    "gov": "Gretchen Whitmer",
+    "party": "Democratic Party",
+    "start": "2019-01-01",
+    "end": "2027-01-01"
+  },
+  {
+    "state": "Oregon",
+    "gov": "Tina Kotek",
+    "party": "Democratic Party",
+    "start": "2023-01-09",
+    "end": null
+  },
+  {
+    "state": "Nevada",
+    "gov": "Joe Lombardo",
+    "party": "Republican Party",
+    "start": "2023-01-02",
+    "end": "2027-01-04"
+  },
+  {
+    "state": "Mississippi",
+    "gov": "Haley Barbour",
+    "party": "Republican Party",
+    "start": "2004-01-13",
+    "end": "2012-01-10"
+  },
+  {
+    "state": "Texas",
+    "gov": "Rick Perry",
+    "party": "Democratic Party",
+    "start": "2000-12-21",
+    "end": "2015-01-20"
+  },
+  {
+    "state": "North Dakota",
+    "gov": "Kelly M. Armstrong",
+    "party": "Republican Party",
+    "start": "2024-12-15",
+    "end": null
+  },
+  {
+    "state": "Washington",
+    "gov": "Christine Gregoire",
+    "party": "Democratic Party",
+    "start": "2005-01-12",
+    "end": "2013-01-16"
+  },
+  {
+    "state": "Maine",
+    "gov": "John Baldacci",
+    "party": "Democratic Party",
+    "start": "2003-01-08",
+    "end": "2011-01-05"
+  },
+  {
+    "state": "Illinois",
+    "gov": "JB Pritzker",
+    "party": "Democratic Party",
+    "start": "2019-01-14",
+    "end": null
+  },
+  {
+    "state": "Colorado",
+    "gov": "Jared Polis",
+    "party": "Democratic Party",
+    "start": "2019-01-08",
+    "end": "2027-01-12"
+  },
+  {
+    "state": "Massachusetts",
+    "gov": "Deval Patrick",
+    "party": "Democratic Party",
+    "start": "2007-01-04",
+    "end": "2015-01-08"
+  },
+  {
+    "state": "South Carolina",
+    "gov": "Mark Sanford",
+    "party": "Republican Party",
+    "start": "2003-01-15",
+    "end": "2011-01-12"
+  },
+  {
+    "state": "Kansas",
+    "gov": "Jeff Colyer",
+    "party": "Republican Party",
+    "start": "2018-01-31",
+    "end": "2019-01-14"
+  },
+  {
+    "state": "Maryland",
+    "gov": "Wes Moore",
+    "party": "Democratic Party",
+    "start": "2023-01-18",
+    "end": null
+  },
+  {
+    "state": "Massachusetts",
+    "gov": "Charlie Baker",
+    "party": "Republican Party",
+    "start": "2015-01-08",
+    "end": "2023-01-05"
+  },
+  {
+    "state": "Louisiana",
+    "gov": "Bobby Jindal",
+    "party": "Republican Party",
+    "start": "2008-01-14",
+    "end": "2016-01-11"
+  },
+  {
+    "state": "Oklahoma",
+    "gov": "Brad Henry",
+    "party": "Democratic Party",
+    "start": "2003-01-13",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "North Carolina",
+    "gov": "Josh Stein",
+    "party": "Democratic Party",
+    "start": "2025-01-01",
+    "end": null
+  },
+  {
+    "state": "New Hampshire",
+    "gov": "Maggie Hassan",
+    "party": "Democratic Party",
+    "start": "2013-01-03",
+    "end": "2017-01-02"
+  },
+  {
+    "state": "Rhode Island",
+    "gov": "Donald Carcieri",
+    "party": "Republican Party",
+    "start": "2003-01-07",
+    "end": "2011-01-04"
+  },
+  {
+    "state": "Florida",
+    "gov": "Charlie Crist",
+    "party": "Democratic Party",
+    "start": "2007-01-02",
+    "end": "2011-01-04"
+  },
+  {
+    "state": "Rhode Island",
+    "gov": "Lincoln Chafee",
+    "party": "Democratic Party",
+    "start": "2011-01-04",
+    "end": "2015-01-06"
+  },
+  {
+    "state": "Ohio",
+    "gov": "John Kasich",
+    "party": "Republican Party",
+    "start": "2011-01-10",
+    "end": "2019-01-14"
+  },
+  {
+    "state": "North Carolina",
+    "gov": "Bev Perdue",
+    "party": "Democratic Party",
+    "start": "2009-01-10",
+    "end": "2013-01-05"
+  },
+  {
+    "state": "Oregon",
+    "gov": "Ted Kulongoski",
+    "party": "Democratic Party",
+    "start": "2003-01-13",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "Missouri",
+    "gov": "Jay Nixon",
+    "party": "Democratic Party",
+    "start": "2009-01-12",
+    "end": "2017-01-09"
+  },
+  {
+    "state": "Idaho",
+    "gov": "Brad Little",
+    "party": "Republican Party",
+    "start": "2019-01-07",
+    "end": null
+  },
+  {
+    "state": "Ohio",
+    "gov": "Ted Strickland",
+    "party": "Democratic Party",
+    "start": "2007-01-08",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "Alabama",
+    "gov": "Robert J. Bentley",
+    "party": "Republican Party",
+    "start": "2011-01-17",
+    "end": "2017-04-10"
+  },
+  {
+    "state": "Wyoming",
+    "gov": "Matt Mead",
+    "party": "Republican Party",
+    "start": "2011-01-03",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "Mississippi",
+    "gov": "Tate Reeves",
+    "party": "Republican Party",
+    "start": "2020-01-14",
+    "end": null
+  },
+  {
+    "state": "Virginia",
+    "gov": "Bob McDonnell",
+    "party": "Republican Party",
+    "start": "2010-01-16",
+    "end": "2014-01-11"
+  },
+  {
+    "state": "Connecticut",
+    "gov": "Ned Lamont",
+    "party": "Democratic Party",
+    "start": "2019-01-09",
+    "end": null
+  },
+  {
+    "state": "New Hampshire",
+    "gov": "Chuck Morse",
+    "party": "Republican Party",
+    "start": "2017-01-02",
+    "end": "2017-01-05"
+  },
+  {
+    "state": "Georgia",
+    "gov": "Sonny Perdue",
+    "party": "Democratic Party",
+    "start": "2003-01-13",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "Connecticut",
+    "gov": "Jodi Rell",
+    "party": "Republican Party",
+    "start": "2004-07-01",
+    "end": "2011-01-05"
+  },
+  {
+    "state": "Missouri",
+    "gov": "Mike Parson",
+    "party": "Republican Party",
+    "start": "2018-06-01",
+    "end": "2025-01-13"
+  },
+  {
+    "state": "Maine",
+    "gov": "Paul LePage",
+    "party": "Republican Party",
+    "start": "2011-01-05",
+    "end": "2019-01-02"
+  },
+  {
+    "state": "North Dakota",
+    "gov": "Jack Dalrymple",
+    "party": "Republican Party",
+    "start": "2010-12-07",
+    "end": "2016-12-15"
+  },
+  {
+    "state": "Alaska",
+    "gov": "Sean Parnell",
+    "party": "Republican Party",
+    "start": "2009-07-26",
+    "end": "2014-12-01"
+  },
+  {
+    "state": "Arkansas",
+    "gov": "Asa Hutchinson",
+    "party": "Republican Party",
+    "start": "2015-01-13",
+    "end": "2023-01-10"
+  },
+  {
+    "state": "Oregon",
+    "gov": "Kate Brown",
+    "party": "Democratic Party",
+    "start": "2015-02-18",
+    "end": "2023-01-09"
+  },
+  {
+    "state": "Hawaii",
+    "gov": "Neil Abercrombie",
+    "party": "Democratic Party",
+    "start": "2010-12-06",
+    "end": "2014-12-01"
+  },
+  {
+    "state": "Arkansas",
+    "gov": "Q27986907",
+    "party": "Republican Party",
+    "start": "2023-01-10",
+    "end": null
+  },
+  {
+    "state": "Kansas",
+    "gov": "Sam Brownback",
+    "party": "Republican Party",
+    "start": "2011-01-10",
+    "end": "2018-01-31"
+  },
+  {
+    "state": "Kansas",
+    "gov": "Mark Parkinson",
+    "party": "Republican Party",
+    "start": "2009-04-28",
+    "end": "2011-01-10"
+  },
+  {
+    "state": "Massachusetts",
+    "gov": "Maura Healey",
+    "party": "Democratic Party",
+    "start": "2023-01-05",
+    "end": null
+  },
+  {
+    "state": "North Dakota",
+    "gov": "Doug Burgum",
+    "party": "Republican Party",
+    "start": "2016-12-15",
+    "end": "2024-12-15"
+  },
+  {
+    "state": "Michigan",
+    "gov": "Rick Snyder",
+    "party": "Republican Party",
+    "start": "2011-01-01",
+    "end": "2019-01-01"
+  },
+  {
+    "state": "Alabama",
+    "gov": "Bob Riley",
+    "party": "Republican Party",
+    "start": "2003-01-20",
+    "end": "2011-01-17"
+  },
+  {
+    "state": "New York",
+    "gov": "Andrew Cuomo",
+    "party": "Democratic Party",
+    "start": "2011-01-01",
+    "end": "2021-08-23"
+  },
+  {
+    "state": "Montana",
+    "gov": "Steve Bullock",
+    "party": "Democratic Party",
+    "start": "2013-01-07",
+    "end": "2021-01-04"
+  },
+  {
+    "state": "Arizona",
+    "gov": "Katie Hobbs",
+    "party": "Democratic Party",
+    "start": "2023-01-02",
+    "end": null
+  },
+  {
+    "state": "Texas",
+    "gov": "Greg Abbott",
+    "party": "Republican Party",
+    "start": "2015-01-20",
+    "end": "2027-01-19"
+  },
+  {
+    "state": "Georgia",
+    "gov": "Nathan Deal",
+    "party": "Republican Party",
+    "start": "2011-01-10",
+    "end": "2019-01-14"
+  },
+  {
+    "state": "Utah",
+    "gov": "Spencer Cox",
+    "party": "Republican Party",
+    "start": "2021-01-04",
+    "end": null
+  },
+  {
+    "state": "Rhode Island",
+    "gov": "Gina Raimondo",
+    "party": "Democratic Party",
+    "start": "2015-01-06",
+    "end": "2021-03-02"
+  },
+  {
+    "state": "Virginia",
+    "gov": "Ralph Northam",
+    "party": "Democratic Party",
+    "start": "2018-01-13",
+    "end": "2022-01-15"
+  },
+  {
+    "state": "Louisiana",
+    "gov": "John Bel Edwards",
+    "party": "Democratic Party",
+    "start": "2016-01-11",
+    "end": "2024-01-08"
+  },
+  {
+    "state": "Alaska",
+    "gov": "Mike J. Dunleavy",
+    "party": "Republican Party",
+    "start": "2018-12-03",
+    "end": "2026-12-07"
+  },
+  {
+    "state": "Missouri",
+    "gov": "Eric Greitens",
+    "party": "Republican Party",
+    "start": "2017-01-09",
+    "end": "2018-06-01"
+  },
+  {
+    "state": "Florida",
+    "gov": "Rick Scott",
+    "party": "Republican Party",
+    "start": "2011-01-04",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "South Carolina",
+    "gov": "Nikki Haley",
+    "party": "Republican Party",
+    "start": "2011-01-12",
+    "end": "2017-01-24"
+  },
+  {
+    "state": "Nevada",
+    "gov": "Steve Sisolak",
+    "party": "Democratic Party",
+    "start": "2019-01-07",
+    "end": "2023-01-02"
+  },
+  {
+    "state": "Illinois",
+    "gov": "Pat Quinn",
+    "party": "Democratic Party",
+    "start": "2009-01-29",
+    "end": "2015-01-12"
+  },
+  {
+    "state": "Maryland",
+    "gov": "Martin O'Malley",
+    "party": "Democratic Party",
+    "start": "2007-01-17",
+    "end": "2015-01-21"
+  },
+  {
+    "state": "Oklahoma",
+    "gov": "Kevin Stitt",
+    "party": "Republican Party",
+    "start": "2019-01-14",
+    "end": "2027-01-11"
+  },
+  {
+    "state": "Nevada",
+    "gov": "Jim Gibbons",
+    "party": "Republican Party",
+    "start": "2007-01-01",
+    "end": "2011-01-03"
+  },
+  {
+    "state": "Virginia",
+    "gov": "Abigail Spanberger",
+    "party": "Democratic Party",
+    "start": "2026-01-17",
+    "end": null
+  },
+  {
+    "state": "Kentucky",
+    "gov": "Andy Beshear",
+    "party": "Democratic Party",
+    "start": "2019-12-10",
+    "end": null
+  },
+  {
+    "state": "Alabama",
+    "gov": "Kay Ivey",
+    "party": "Republican Party",
+    "start": "2017-04-10",
+    "end": "2027-01-18"
+  },
+  {
+    "state": "Minnesota",
+    "gov": "Tim Pawlenty",
+    "party": "Republican Party",
+    "start": "2003-01-06",
+    "end": "2011-01-03"
+  },
+  {
+    "state": "Minnesota",
+    "gov": "Tim Walz",
+    "party": "Democratic Party",
+    "start": "2019-01-07",
+    "end": "2027-01-04"
+  },
+  {
+    "state": "Nevada",
+    "gov": "Brian Sandoval",
+    "party": "Republican Party",
+    "start": "2011-01-03",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "Kentucky",
+    "gov": "Matt Bevin",
+    "party": "Republican Party",
+    "start": "2015-12-08",
+    "end": "2019-12-10"
+  },
+  {
+    "state": "Montana",
+    "gov": "Brian Schweitzer",
+    "party": "Democratic Party",
+    "start": "2005-01-03",
+    "end": "2013-01-07"
+  },
+  {
+    "state": "Colorado",
+    "gov": "Bill Ritter",
+    "party": "Democratic Party",
+    "start": "2007-01-09",
+    "end": "2011-01-11"
+  },
+  {
+    "state": "California",
+    "gov": "Jerry Brown",
+    "party": "Democratic Party",
+    "start": "2011-01-03",
+    "end": "2019-01-17"
+  },
+  {
+    "state": "New Jersey",
+    "gov": "Phil Murphy",
+    "party": "Democratic Party",
+    "start": "2018-01-16",
+    "end": "2026-01-20"
+  },
+  {
+    "state": "Virginia",
+    "gov": "Glenn Youngkin",
+    "party": "Republican Party",
+    "start": "2022-01-15",
+    "end": "2026-01-17"
+  },
+  {
+    "state": "Georgia",
+    "gov": "Brian Kemp",
+    "party": "Republican Party",
+    "start": "2019-01-14",
+    "end": "2027-01-12"
+  },
+  {
+    "state": "Texas",
+    "gov": "Rick Perry",
+    "party": "Republican Party",
+    "start": "2000-12-21",
+    "end": "2015-01-20"
+  },
+  {
+    "state": "Vermont",
+    "gov": "Phil Scott",
+    "party": "Republican Party",
+    "start": "2017-01-05",
+    "end": null
+  },
+  {
+    "state": "South Dakota",
+    "gov": "Mike Rounds",
+    "party": "Republican Party",
+    "start": "2003-01-07",
+    "end": "2011-01-08"
+  },
+  {
+    "state": "Minnesota",
+    "gov": "Mark Dayton",
+    "party": "Minnesota Democratic–Farmer–Labor Party",
+    "start": "2011-01-03",
+    "end": "2019-01-07"
+  },
+  {
+    "state": "Nebraska",
+    "gov": "Pete Ricketts",
+    "party": "Republican Party",
+    "start": "2015-01-08",
+    "end": "2023-01-05"
+  },
+  {
+    "state": "Kentucky",
+    "gov": "Steve Beshear",
+    "party": "Democratic Party",
+    "start": "2007-12-11",
+    "end": "2015-12-08"
+  },
+  {
+    "state": "New York",
+    "gov": "Kathy Hochul",
+    "party": "Democratic Party",
+    "start": "2021-08-24",
+    "end": null
+  },
+  {
+    "state": "Kansas",
+    "gov": "Laura Kelly",
+    "party": "Democratic Party",
+    "start": "2019-01-14",
+    "end": "2027-01-11"
+  },
+  {
+    "state": "Nebraska",
+    "gov": "Dave Heineman",
+    "party": "Republican Party",
+    "start": "2005-01-20",
+    "end": "2015-01-08"
+  },
+  {
+    "state": "Maine",
+    "gov": "Janet T. Mills",
+    "party": "Democratic Party",
+    "start": "2019-01-02",
+    "end": "2027-01-06"
+  },
+  {
+    "state": "Ohio",
+    "gov": "Mike DeWine",
+    "party": "Republican Party",
+    "start": "2019-01-14",
+    "end": "2027-01-11"
+  },
+  {
+    "state": "Florida",
+    "gov": "Charlie Crist",
+    "party": "Republican Party",
+    "start": "2007-01-02",
+    "end": "2011-01-04"
+  },
+  {
+    "state": "Washington",
+    "gov": "Jay Inslee",
+    "party": "Democratic Party",
+    "start": "2013-01-16",
+    "end": "2025-01-15"
+  },
+  {
+    "state": "Wyoming",
+    "gov": "Dave Freudenthal",
+    "party": "Democratic Party",
+    "start": "2003-01-06",
+    "end": "2011-01-03"
+  },
+  {
+    "state": "Delaware",
+    "gov": "Bethany Hall-Long",
+    "party": "Democratic Party",
+    "start": "2025-01-07",
+    "end": "2025-01-21"
+  },
+  {
+    "state": "Pennsylvania",
+    "gov": "Ed Rendell",
+    "party": "Democratic Party",
+    "start": "2003-01-21",
+    "end": "2011-01-18"
+  },
+  {
+    "state": "West Virginia",
+    "gov": "Earl Ray Tomblin",
+    "party": "Democratic Party",
+    "start": "2010-11-15",
+    "end": "2017-01-16"
+  },
+  {
+    "state": "New Mexico",
+    "gov": "Susana Martinez",
+    "party": "Republican Party",
+    "start": "2011-01-01",
+    "end": "2019-01-01"
+  },
+  {
+    "state": "Delaware",
+    "gov": "John Carney",
+    "party": "Democratic Party",
+    "start": "2017-01-17",
+    "end": "2025-01-07"
+  },
+  {
+    "state": "New Mexico",
+    "gov": "Michelle Lujan Grisham",
+    "party": "Democratic Party",
+    "start": "2019-01-01",
+    "end": "2027-01-01"
+  },
+  {
+    "state": "West Virginia",
+    "gov": "Jim Justice",
+    "party": "Democratic Party",
+    "start": "2017-01-16",
+    "end": "2025-01-13"
+  },
+  {
+    "state": "Iowa",
+    "gov": "Chet Culver",
+    "party": "Democratic Party",
+    "start": "2007-01-12",
+    "end": "2011-01-14"
+  },
+  {
+    "state": "Pennsylvania",
+    "gov": "Tom Corbett",
+    "party": "Republican Party",
+    "start": "2011-01-18",
+    "end": "2015-01-20"
+  },
+  {
+    "state": "Tennessee",
+    "gov": "Phil Bredesen",
+    "party": "Democratic Party",
+    "start": "2003-01-18",
+    "end": "2011-01-15"
+  },
+  {
+    "state": "Delaware",
+    "gov": "Matt Meyer",
+    "party": "Democratic Party",
+    "start": "2025-01-21",
+    "end": null
+  },
+  {
+    "state": "Pennsylvania",
+    "gov": "Josh Shapiro",
+    "party": "Democratic Party",
+    "start": "2023-01-17",
+    "end": null
+  },
+  {
+    "state": "Indiana",
+    "gov": "Mike Braun",
+    "party": "Republican Party",
+    "start": "2025-01-13",
+    "end": null
+  },
+  {
+    "state": "Indiana",
+    "gov": "Mitch Daniels",
+    "party": "Republican Party",
+    "start": "2005-01-10",
+    "end": "2013-01-14"
+  },
+  {
+    "state": "West Virginia",
+    "gov": "Patrick Morrisey",
+    "party": "Republican Party",
+    "start": "2025-01-13",
+    "end": null
+  },
+  {
+    "state": "Iowa",
+    "gov": "Kim Reynolds",
+    "party": "Republican Party",
+    "start": "2017-05-24",
+    "end": "2027-01-12"
+  },
+  {
+    "state": "Pennsylvania",
+    "gov": "Tom Wolf",
+    "party": "Democratic Party",
+    "start": "2015-01-20",
+    "end": "2023-01-17"
+  },
+  {
+    "state": "Tennessee",
+    "gov": "Bill Haslam",
+    "party": "Republican Party",
+    "start": "2011-01-15",
+    "end": "2019-01-19"
+  },
+  {
+    "state": "Indiana",
+    "gov": "Eric Holcomb",
+    "party": "Republican Party",
+    "start": "2017-01-09",
+    "end": "2025-01-13"
+  },
+  {
+    "state": "Delaware",
+    "gov": "Jack Markell",
+    "party": "Democratic Party",
+    "start": "2009-01-20",
+    "end": "2017-01-17"
+  },
+  {
+    "state": "New Mexico",
+    "gov": "Bill Richardson",
+    "party": "Democratic Party",
+    "start": "2003-01-01",
+    "end": "2011-01-01"
+  },
+  {
+    "state": "West Virginia",
+    "gov": "Jim Justice",
+    "party": "Republican Party",
+    "start": "2017-01-16",
+    "end": "2025-01-13"
+  },
+  {
+    "state": "Indiana",
+    "gov": "Mike Pence",
+    "party": "Republican Party",
+    "start": "2013-01-14",
+    "end": "2017-01-09"
+  },
+  {
+    "state": "Iowa",
+    "gov": "Terry Branstad",
+    "party": "Republican Party",
+    "start": "2011-01-14",
+    "end": "2017-05-24"
+  },
+  {
+    "state": "Tennessee",
+    "gov": "Bill Lee",
+    "party": "Republican Party",
+    "start": "2019-01-19",
+    "end": "2027-01-16"
+  }
+]

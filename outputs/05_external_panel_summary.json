@@ -1,0 +1,91 @@
+{
+  "house_district_congress_rows": 3480,
+  "by_congress_seats": {
+    "112": 435,
+    "113": 435,
+    "114": 435,
+    "115": 435,
+    "116": 435,
+    "117": 435,
+    "118": 435,
+    "119": 435
+  },
+  "committee_counts_by_congress": {
+    "112": {
+      "HSAP": 49,
+      "HSHM": 33,
+      "HSPW": 58,
+      "HSAS": 62,
+      "HSSM": 26
+    },
+    "113": {
+      "HSAP": 51,
+      "HSHM": 31,
+      "HSPW": 59,
+      "HSAS": 61,
+      "HSSM": 25
+    },
+    "114": {
+      "HSAP": 51,
+      "HSHM": 30,
+      "HSPW": 58,
+      "HSAS": 63,
+      "HSSM": 23
+    },
+    "115": {
+      "HSAP": 51,
+      "HSHM": 30,
+      "HSPW": 60,
+      "HSAS": 61,
+      "HSSM": 23
+    },
+    "116": {
+      "HSAP": 53,
+      "HSHM": 31,
+      "HSPW": 66,
+      "HSAS": 57,
+      "HSSM": 24
+    },
+    "117": {
+      "HSAP": 58,
+      "HSHM": 35,
+      "HSPW": 67,
+      "HSAS": 58,
+      "HSSM": 25
+    },
+    "118": {
+      "HSAP": 61,
+      "HSHM": 32,
+      "HSPW": 63,
+      "HSAS": 58,
+      "HSSM": 27
+    },
+    "119": {
+      "HSAP": 62,
+      "HSHM": 31,
+      "HSPW": 66,
+      "HSAS": 57,
+      "HSSM": 24
+    }
+  },
+  "election_matched_share": 0.9825,
+  "election_contested_2p_rows": 3091,
+  "election_party_matches_seated_share": 0.9956,
+  "close_races_abs_margin_lt_5pct": 521,
+  "close_races_abs_margin_lt_10pct": 1115,
+  "close_races_by_congress_lt_5pct": {
+    "112": 78,
+    "113": 60,
+    "114": 42,
+    "115": 33,
+    "116": 90,
+    "117": 78,
+    "118": 73,
+    "119": 67
+  },
+  "fema_county_fy_rows": 47475,
+  "fema_counties": 3165,
+  "fema_county_fy_with_dr": 12936,
+  "county_adjacency_pairs_total": 9283,
+  "county_adjacency_pairs_same_state": 7981
+}

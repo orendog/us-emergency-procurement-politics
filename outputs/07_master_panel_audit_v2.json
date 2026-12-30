@@ -1,0 +1,43 @@
+{
+  "n_total": 53679,
+  "total_dollars_B": 140.006,
+  "def_primary_v2_counts": {
+    "covid_only": 19826,
+    "no_def_code": 17124,
+    "disaster_or_other_emergency_only": 7296,
+    "iija_only": 4451,
+    "wildfire_only": 3039,
+    "mixed": 1760,
+    "ukraine_only": 183
+  },
+  "mislabeled_covid_fixed": 542,
+  "mixed_with_covid_count": 1368,
+  "in_core_15yr_old": 29761,
+  "in_core_15yr_no_covid": 27588,
+  "in_fema_usfs_15yr": 25129,
+  "in_fema_only_15yr": 8139,
+  "in_usfs_only_15yr": 16990,
+  "in_fema_usfs_disaster_coded": 5482,
+  "in_fema_usfs_nondisaster": 16835,
+  "is_order_old_pct": 67.63,
+  "is_order_v2_pct": 69.13,
+  "congress_boundary_rows_fixed_vs_fy": 2855,
+  "pres_boundary_rows_fixed_vs_fy": 1788,
+  "congress_changed_vs_v1": 0,
+  "cross_state_leakage_15yr_pct": 44.77,
+  "cross_cd_leakage_15yr_pct": 55.33,
+  "local_area_set_aside_count": 584,
+  "pre_fy2021_rcp_source": {
+    "zcta_crosswalk": 17286,
+    "geocode_exact": 6172,
+    "unassigned": 1569,
+    "single_cd_county": 69
+  },
+  "post_fy2021_rcp_source": {
+    "geocode_exact": 22062,
+    "zcta_crosswalk": 5687,
+    "unassigned": 776,
+    "usaspending_rcp_curr_118_119": 32,
+    "single_cd_county": 26
+  }
+}

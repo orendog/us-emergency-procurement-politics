@@ -1,0 +1,99 @@
+{
+  "total_dedup_awards": 53679,
+  "total_dollars_billions": 140.006,
+  "by_fy": {
+    "2012": 827,
+    "2013": 800,
+    "2014": 812,
+    "2015": 945,
+    "2016": 1405,
+    "2017": 2230,
+    "2018": 3426,
+    "2019": 4488,
+    "2020": 10163,
+    "2021": 4849,
+    "2022": 5762,
+    "2023": 5290,
+    "2024": 5076,
+    "2025": 3535,
+    "2026": 4071
+  },
+  "by_congress": {
+    "112": 949,
+    "113": 1571,
+    "114": 2498,
+    "115": 5985,
+    "116": 14812,
+    "117": 10455,
+    "118": 10386,
+    "119": 7023
+  },
+  "sample_flags": {
+    "in_fema_usfs_15yr": 25129,
+    "in_nia_emergency": 1612,
+    "in_def_panel": 36544,
+    "in_def_fy20_26": 28782,
+    "in_core_15yr_excl_covid_iija": 29761
+  },
+  "def_primary_counts": {
+    "covid_only": 19284,
+    "no_def_code": 17124,
+    "disaster_or_other_emergency_only": 7296,
+    "iija_only": 4451,
+    "wildfire_only": 3039,
+    "mixed": 2302,
+    "ukraine_only": 183
+  },
+  "fema_usfs_by_fy": {
+    "2012": 819,
+    "2013": 791,
+    "2014": 788,
+    "2015": 784,
+    "2016": 967,
+    "2017": 1254,
+    "2018": 1396,
+    "2019": 1149,
+    "2020": 1250,
+    "2021": 1683,
+    "2022": 2590,
+    "2023": 2734,
+    "2024": 3219,
+    "2025": 2532,
+    "2026": 3173
+  },
+  "nia_top10": {
+    "COVID-19 2020": 1352,
+    "HURRICANE MARIA 2017": 83,
+    "HURRICANE SANDY 2013": 54,
+    "HURRICANE HARVEY 2017": 33,
+    "OPERATION FREEDOM'S SENTINEL (OFS)": 18,
+    "HURRICANE IRMA 2017": 15,
+    "HURRICANE MICHAEL 2019": 11,
+    "HURRICANE FLORENCE 2018": 10,
+    "OPERATIONS IN IRAQ AND SYRIA": 9,
+    "HURRICANE IRENE 2011": 7
+  },
+  "pop_cd_source": {
+    "zcta_crosswalk": 44703,
+    "unassigned": 6934,
+    "single_cd_county": 1126,
+    "usaspending_pop_orig_validated": 916
+  },
+  "rcp_cd_source": {
+    "geocode_exact": 28234,
+    "zcta_crosswalk": 22973,
+    "unassigned": 2345,
+    "single_cd_county": 95,
+    "usaspending_rcp_curr_118_119": 32
+  },
+  "pop_cd_clean_share": 0.8708,
+  "rcp_cd_clean_share": 0.9563,
+  "cross_district_share_all": 0.5533,
+  "cross_district_share_fema_usfs": 0.5547,
+  "discretion_shares_all": {
+    "disc_strict": 0.1884,
+    "disc_broad": 0.2855,
+    "disc_single_offer_of_reported": 0.4976,
+    "is_order": 0.6763
+  }
+}
